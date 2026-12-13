@@ -1,4 +1,4 @@
-# Surface-code memory on IQM Emerald
+# Surface-code quantum error correction on IQM Emerald
 
 A distance-3 rotated surface code (17 qubits) run as a quantum memory on **IQM Emerald
 hardware**, decoded, and fitted to a logical error rate per round (ε_L). PushQuantum 2026 IQM
@@ -6,6 +6,13 @@ challenge, Qiskit and Qrisp tracks ([CHALLENGE.md](CHALLENGE.md)).
 
 Constraints of every run: no mid-circuit reset, zero SWAPs, native CZ + PRX gates, IQM
 server-side dynamical decoupling (DD).
+
+## Research highlights
+
+- **17-qubit distance-3 rotated surface code** executed on superconducting hardware without mid-circuit reset or SWAP gates.
+- **8.59% → 2.12%** logical error per round in the team's optimized configuration (approximately 4× reduction).
+- **Aziz Chebil's contribution:** Qiskit hardware pipeline, calibration-aware placement, readout characterization, decoder comparisons and payload verification ([technical results](pipeline/RESULTS.md)). Circuit optimization and the Qrisp implementation are credited separately below.
+- Reproducible analysis of recorded hardware data; no hardware account is required for the local refit.
 
 ## Result
 
